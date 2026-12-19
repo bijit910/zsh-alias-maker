@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Zsh Alias Maker
+Comment=Add aliases to your Zsh configuration
+Exec=python3 /home/orio/GnomeProjects/zsh-alias-maker/main.py
+Icon=io.github.orio.ZshAliasMaker
+Terminal=false
+Categories=Utility;GNOME;
+StartupWMClass=io.github.orio.ZshAliasMaker
